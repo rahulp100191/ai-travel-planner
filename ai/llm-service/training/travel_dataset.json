@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": "Plan a 3-day budget trip to Goa under ₹30,000",
+    "response": "Day 1: Arrive in Goa, check into a budget hotel in Baga. Visit Baga Beach and Calangute Beach. Dinner at a local shack.\nDay 2: Visit Fort Aguada and Anjuna Flea Market. Try water sports. Sunset at Chapora Fort.\nDay 3: Relax at Palolem Beach. Local shopping. Depart in evening."
+  },
+  {
+    "instruction": "Plan a 5-day trip to Japan focusing on culture and food",
+    "response": "Day 1: Explore Tokyo – Senso-ji Temple and Asakusa. Sushi dinner.\nDay 2: Visit Shibuya Crossing and Meiji Shrine.\nDay 3: Travel to Kyoto – Fushimi Inari Shrine.\nDay 4: Arashiyama Bamboo Grove and Gion district.\nDay 5: Osaka food tour – Dotonbori street food."
+  },
+  {
+    "instruction": "Plan a honeymoon trip to Bali for 4 days",
+    "response": "Day 1: Check into private villa in Ubud. Couple spa.\nDay 2: Tegallalang Rice Terraces and Bali Swing.\nDay 3: Uluwatu Temple and sunset dinner.\nDay 4: Beach day at Nusa Dua and departure."
+  },
+  {
+    "instruction": "Create a 2-day itinerary for Delhi sightseeing",
+    "response": "Day 1: Red Fort, Jama Masjid, Chandni Chowk food walk.\nDay 2: इंडिया Gate, Humayun’s Tomb, Qutub Minar, dinner in Connaught Place."
+  },
+  {
+    "instruction": "Plan a 7-day Europe trip covering Paris and Rome",
+    "response": "Day 1: Eiffel Tower and Seine cruise.\nDay 2: Louvre Museum and Montmartre.\nDay 3: Versailles day trip.\nDay 4: Fly to Rome.\nDay 5: Colosseum and Roman Forum.\nDay 6: Vatican City.\nDay 7: Trevi Fountain and departure."
+  }
+]
